@@ -31,7 +31,7 @@ export default function Home() {
           <img src={asset("images/strength-wide.jpg")} alt="" loading="lazy" />
           <div className="corner-body">
             <p className="corner-label">Red corner</p>
-            <h2>The Gym (London)</h2>
+            <h2>The Gym</h2>
             <p>One-to-one and small group boxing, strength and fitness sessions in a fully equipped private gym in Enfield.</p>
             <span className="corner-link">See sessions and prices</span>
           </div>
