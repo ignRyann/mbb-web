@@ -8,7 +8,7 @@ export const site = {
   phone: "07831 663629",
   phoneHref: "tel:+447831663629",
   location: "Enfield, North London",
-  instagram: "http://instagram.com/mbbcoaching",
+  instagram: "https://www.instagram.com/miahbrothersboxing/",
   facebook: "https://www.facebook.com/miahbrothersboxing",
 
   bookingPage: "https://miahbrothersboxing.setmore.com/",
