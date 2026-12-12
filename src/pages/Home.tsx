@@ -37,7 +37,7 @@ export default function Home() {
           </div>
         </Link>
         <Link to="/onlineacademy" className="corner corner--blue">
-          <img src={asset("images/ring-walk.jpg")} alt="" loading="lazy" />
+          <img className="corner-img--academy" src={asset("images/online-academy-coaching.jpg")} alt="" loading="lazy" />
           <div className="corner-body">
             <p className="corner-label">Blue corner</p>
             <h2>The Online Academy</h2>

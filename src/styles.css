@@ -273,7 +273,11 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
 .corner-label { font-weight: 700; margin-bottom: 10px; }
 .corner h2 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(2.8rem, 5.4vw, 5rem); line-height: 0.88; margin-bottom: 18px; }
 .corner-link { display: inline-block; margin-top: 8px; font-weight: 700; border-bottom: 3px solid var(--white); padding-bottom: 2px; }
-@media (max-width: 760px) { .corners { grid-template-columns: 1fr; } }
+.corner img.corner-img--academy { object-position: 60% 30%; }
+@media (max-width: 760px) {
+  .corners { grid-template-columns: 1fr; }
+  .corner img.corner-img--academy { object-position: 85% 30%; }
+}
 
 /* ---------- Sections ---------- */
 
