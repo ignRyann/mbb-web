@@ -173,6 +173,7 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
 /* ---------- Home: fight bill hero ---------- */
 
 .bill {
+  overflow: hidden; /* keep the entrance animation from widening the page on phones */
   display: grid;
   grid-template-columns: 1.05fr 1fr;
   min-height: calc(100svh - var(--header-h) - 4px);
@@ -236,8 +237,8 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
   to { opacity: 1; transform: none; }
 }
 @keyframes photoIn {
-  from { opacity: 0; transform: scale(1.06); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 @media (max-width: 860px) {
@@ -366,10 +367,10 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
 
 .services { display: grid; gap: 24px; }
 .service {
-  display: grid; grid-template-columns: 0.8fr 1.2fr;
+  display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
   background: var(--white);
 }
-.service:nth-child(even) { grid-template-columns: 1.2fr 0.8fr; }
+.service:nth-child(even) { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
 .service:nth-child(even) .service-img { order: 2; }
 .service-img { position: relative; min-height: 340px; }
 .service-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -381,7 +382,7 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
 .tags li { position: relative; padding-left: 18px; margin-bottom: 4px; break-inside: avoid; }
 .tags li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 7px; height: 7px; background: var(--corner); }
 @media (max-width: 760px) {
-  .service, .service:nth-child(even) { grid-template-columns: 1fr; }
+  .service, .service:nth-child(even) { grid-template-columns: minmax(0, 1fr); }
   .service:nth-child(even) .service-img { order: 0; }
   .service-img { min-height: 0; aspect-ratio: 16 / 10; }
 }
@@ -481,7 +482,7 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
 
 .carousel {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   grid-template-areas:
     "prev slides next"
     ".    nav    .";
@@ -562,7 +563,7 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
 
 @media (max-width: 600px) {
   .carousel {
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: auto minmax(0, 1fr) auto;
     grid-template-areas:
       "slides slides slides"
       "prev   nav    next";
@@ -575,6 +576,13 @@ body:has(.corner-blue) .site-header { --corner: var(--blue); --corner-dark: var(
       "prev   nav    next";
   }
   .carousel-arrow { width: 46px; height: 46px; }
+}
+@media (max-width: 380px) {
+  .tags { columns: 1; }
+  .carousel-arrow { width: 42px; height: 42px; }
+  .carousel-nav { gap: 0; }
+  .carousel-dot { width: 26px; }
+  .carousel-pause { margin-left: 4px; padding-left: 6px; }
 }
 
 /* ---------- Plans ---------- */
