@@ -4,6 +4,7 @@ import { PlanGrid } from "../components/PlanCard";
 import Gallery from "../components/Gallery";
 import TestimonialCarousel from "../components/TestimonialCarousel";
 import ContactForm from "../components/ContactForm";
+import { asset } from "../asset";
 
 export default function Gym() {
   return (
@@ -19,7 +20,7 @@ export default function Gym() {
               <a className="btn btn--outline-light" href="#prices">See prices</a>
             </div>
           </div>
-          <img className="page-hero-img" src="/images/gym-ring.jpg" alt="Padwork in the ring at the MBB gym" width="1231" height="1280" />
+          <img className="page-hero-img" src={asset("images/gym-ring.jpg")} alt="Padwork in the ring at the MBB gym" width="1231" height="1280" />
         </div>
       </header>
 
@@ -32,15 +33,15 @@ export default function Gym() {
             </div>
           </div>
           <div className="photo-pair">
-            <img src="/images/coaches.jpg" alt="Two of the Miah brothers in MBB training tops" loading="lazy" />
-            <img src="/images/win-red-corner.jpg" alt="MBB boxer with his hand raised after a win" loading="lazy" />
+            <img src={asset("images/coaches.jpg")} alt="Two of the Miah brothers in MBB training tops" loading="lazy" />
+            <img src={asset("images/win-red-corner.jpg")} alt="MBB boxer with his hand raised after a win" loading="lazy" />
           </div>
         </div>
       </section>
 
       <section className="band" aria-labelledby="free-title">
         <div className="wrap band-inner">
-          <img className="band-logo" src="/images/logo-boxing-fitness.jpg" alt="" width="1519" height="1518" loading="lazy" />
+          <img className="band-logo" src={asset("images/logo-boxing-fitness.jpg")} alt="" width="1519" height="1518" loading="lazy" />
           <div>
             <h2 id="free-title" className="h-band">Get your first session free</h2>
             <p>For details on our pricing, offers and discounts, visit our booking page.</p>

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { site } from "../content/site";
 import { categories } from "../content/store";
 import HeroPhotos from "../components/HeroPhotos";
+import { asset } from "../asset";
 
 export default function Home() {
   return (
@@ -27,7 +28,7 @@ export default function Home() {
 
       <section className="corners" aria-label="Ways to train">
         <Link to="/gym" className="corner corner--red">
-          <img src="/images/strength-wide.jpg" alt="" loading="lazy" />
+          <img src={asset("images/strength-wide.jpg")} alt="" loading="lazy" />
           <div className="corner-body">
             <p className="corner-label">Red corner</p>
             <h2>The Gym (London)</h2>
@@ -36,7 +37,7 @@ export default function Home() {
           </div>
         </Link>
         <Link to="/onlineacademy" className="corner corner--blue">
-          <img src="/images/ring-walk.jpg" alt="" loading="lazy" />
+          <img src={asset("images/ring-walk.jpg")} alt="" loading="lazy" />
           <div className="corner-body">
             <p className="corner-label">Blue corner</p>
             <h2>The Online Academy</h2>
@@ -57,7 +58,7 @@ export default function Home() {
             <Link className="btn" to="/gym">Meet us at the gym</Link>
           </div>
           <figure className="framed">
-            <img src="/images/coaches.jpg" alt="Two of the Miah brothers in MBB training tops" width="760" height="935" loading="lazy" />
+            <img src={asset("images/coaches.jpg")} alt="Two of the Miah brothers in MBB training tops" width="760" height="935" loading="lazy" />
           </figure>
         </div>
       </section>

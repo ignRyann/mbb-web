@@ -2,6 +2,7 @@ import { site } from "../content/site";
 import { credentials, plans, program, promise, testimonials } from "../content/academy";
 import { PlanGrid } from "../components/PlanCard";
 import TestimonialCarousel from "../components/TestimonialCarousel";
+import { asset } from "../asset";
 
 export default function Academy() {
   return (
@@ -20,7 +21,7 @@ export default function Academy() {
               <a className="btn btn--outline-light" href="#programme">What's included</a>
             </div>
           </div>
-          <img className="page-hero-img" src="/images/coaches.jpg" alt="Two of the Miah brothers in MBB training tops" width="760" height="935" />
+          <img className="page-hero-img" src={asset("images/coaches.jpg")} alt="Two of the Miah brothers in MBB training tops" width="760" height="935" />
         </div>
       </header>
 
@@ -31,7 +32,7 @@ export default function Academy() {
             <div className="creds">
               {credentials.map((c, i) => (
                 <article key={c.title} className="cred">
-                  {i < 2 && <img className="cred-medal" src="/images/medal.png" alt="" width="64" height="64" loading="lazy" />}
+                  {i < 2 && <img className="cred-medal" src={asset("images/medal.png")} alt="" width="64" height="64" loading="lazy" />}
                   <div>
                     <h3>{c.title}</h3>
                     {c.body.map((b) => <p key={b}>{b}</p>)}
@@ -41,8 +42,8 @@ export default function Academy() {
             </div>
           </div>
           <div className="photo-pair">
-            <img src="/images/win-red-corner.jpg" alt="MBB boxer with his hand raised by the referee after a win" loading="lazy" />
-            <img src="/images/bout.jpg" alt="MBB boxer throwing a jab during an amateur bout" loading="lazy" />
+            <img src={asset("images/win-red-corner.jpg")} alt="MBB boxer with his hand raised by the referee after a win" loading="lazy" />
+            <img src={asset("images/bout.jpg")} alt="MBB boxer throwing a jab during an amateur bout" loading="lazy" />
           </div>
         </div>
       </section>
@@ -77,7 +78,7 @@ export default function Academy() {
       <section className="section section--tight" aria-labelledby="promise-title">
         <div className="wrap">
           <div className="promise">
-            <img src="/images/guarantee-90-day.png" alt="90 day money back guarantee" width="520" height="478" loading="lazy" />
+            <img src={asset("images/guarantee-90-day.png")} alt="90 day money back guarantee" width="520" height="478" loading="lazy" />
             <div>
               <h2 id="promise-title" className="h-band">Our promise</h2>
               {promise.map((p) => <p key={p}>{p}</p>)}

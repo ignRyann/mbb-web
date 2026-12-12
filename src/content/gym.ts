@@ -1,4 +1,5 @@
 import { site, type Plan, type Testimonial } from "./site";
+import { asset } from "../asset";
 
 export const about = [
   "Miah Brothers Boxing is a family owned private boxing and fitness gym located in North London, Enfield.",
@@ -45,7 +46,7 @@ export const services = [
   {
     name: "One to one sessions",
     tagline: "Customised just for you",
-    image: "/images/strength-square.jpg",
+    image: asset("images/strength-square.jpg"),
     imageAlt: "Coach guiding a client through a dumbbell press",
     body: [
       "In a one to one session, we can better understand your unique strengths and weaknesses and best prepare you to continue moving forward. You can expect to improve at a significantly faster rate.",
@@ -54,7 +55,7 @@ export const services = [
   {
     name: "Olympic style boxing",
     tagline: "Train like a boxer",
-    image: "/images/bout.jpg",
+    image: asset("images/bout.jpg"),
     imageAlt: "MBB boxer throwing a jab during an amateur bout",
     body: [
       "Learn the art of boxing and get fit in our Olympic Style Boxing lessons.",
@@ -69,7 +70,7 @@ export const services = [
   {
     name: "Strength and fitness",
     tagline: "Get in fighting shape",
-    image: "/images/bagwork.jpg",
+    image: asset("images/bagwork.jpg"),
     imageAlt: "Client working the heavy bag",
     body: [
       "Improve your health with our strength and fitness sessions.",
@@ -83,7 +84,7 @@ export const services = [
   {
     name: "Group sessions",
     tagline: "Bring your gym partner",
-    image: "/images/group-session.jpg",
+    image: asset("images/group-session.jpg"),
     imageAlt: "Three young boxers gloved up by the ring",
     body: [
       "Workouts are always more fun with friends.",
@@ -93,12 +94,12 @@ export const services = [
 ];
 
 export const gallery = [
-  { src: "/images/gym-ring.jpg", alt: "Padwork in the ring under the speed bag", area: "ring" },
-  { src: "/images/strength-wide.jpg", alt: "Strength session in front of the red gym wall", area: "wide" },
-  { src: "/images/bagwork.jpg", alt: "Heavy bag session", area: "bag" },
-  { src: "/images/group-session.jpg", alt: "Three young boxers gloved up by the ropes", area: "group" },
-  { src: "/images/win-red-corner.jpg", alt: "Red corner boxer with his hand raised by the referee", area: "win" },
-  { src: "/images/strength-square.jpg", alt: "Coach spotting a dumbbell shoulder press", area: "sq" },
+  { src: asset("images/gym-ring.jpg"), alt: "Padwork in the ring under the speed bag", area: "ring" },
+  { src: asset("images/strength-wide.jpg"), alt: "Strength session in front of the red gym wall", area: "wide" },
+  { src: asset("images/bagwork.jpg"), alt: "Heavy bag session", area: "bag" },
+  { src: asset("images/group-session.jpg"), alt: "Three young boxers gloved up by the ropes", area: "group" },
+  { src: asset("images/win-red-corner.jpg"), alt: "Red corner boxer with his hand raised by the referee", area: "win" },
+  { src: asset("images/strength-square.jpg"), alt: "Coach spotting a dumbbell shoulder press", area: "sq" },
 ] as const;
 
 const checkout = site.gymPlansCheckout;

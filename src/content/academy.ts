@@ -1,4 +1,5 @@
 import { site, type Plan, type Testimonial } from "./site";
+import { asset } from "../asset";
 
 export const credentials = [
   {
@@ -161,7 +162,7 @@ export const testimonials: Testimonial[] = [
       "They are great people too. They really care about their athletes and go above expectations.",
     ],
     photo: {
-      src: "/images/ife-adebayo.jpg",
+      src: asset("images/ife-adebayo.jpg"),
       alt: "Ife Adebayo raising his fist in the ring after winning his first fight",
       position: "52% center",
     },
@@ -174,7 +175,7 @@ export const testimonials: Testimonial[] = [
       "The structure and detail they bring makes every session purposeful – it's proper development, not just going through the motions.",
     ],
     photo: {
-      src: "/images/ellison-suci.jpg",
+      src: asset("images/ellison-suci.jpg"),
       alt: "Ellison Suci flexing in the ring after a professional fight",
       position: "center 40%",
     },
@@ -188,7 +189,7 @@ export const testimonials: Testimonial[] = [
       "Everything is structured, intentional, and actually translates into the ring.",
     ],
     photo: {
-      src: "/images/ring-walk.jpg",
+      src: asset("images/ring-walk.jpg"),
       alt: "Jawad Ilyas in the ring at a tournament",
       position: "center 30%",
     },
@@ -201,7 +202,7 @@ export const testimonials: Testimonial[] = [
       "They kept me accountable, monitored my nutrition, and helped me build sustainable habits.",
     ],
     photo: {
-      src: "/images/laura-mcmillan.jpg",
+      src: asset("images/laura-mcmillan.jpg"),
       alt: "Boxer in red gloves throwing a jab during training",
       position: "center 35%",
     },

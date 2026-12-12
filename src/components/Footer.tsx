@@ -1,19 +1,20 @@
 import { Link } from "react-router-dom";
 import { site } from "../content/site";
+import { asset } from "../asset";
 
 export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="wrap footer-grid">
         <div className="footer-brand">
-          <img className="footer-logo" src="/images/logo-white.png" alt="Miah Brothers Boxing" width="669" height="358" />
+          <img className="footer-logo" src={asset("images/logo-white.png")} alt="Miah Brothers Boxing" width="669" height="358" />
           <p>A family owned boxing and fitness gym in {site.location}, with structured online coaching for boxers everywhere.</p>
           <div className="socials">
             <a href={site.instagram} target="_blank" rel="noreferrer" aria-label="Instagram">
-              <img src="/images/icon-instagram.png" alt="" width="148" height="148" />
+              <img src={asset("images/icon-instagram.png")} alt="" width="148" height="148" />
             </a>
             <a href={site.facebook} target="_blank" rel="noreferrer" aria-label="Facebook">
-              <img src="/images/icon-facebook.png" alt="" width="79" height="150" />
+              <img src={asset("images/icon-facebook.png")} alt="" width="79" height="150" />
             </a>
           </div>
         </div>

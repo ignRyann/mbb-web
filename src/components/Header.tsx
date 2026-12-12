@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { site } from "../content/site";
+import { asset } from "../asset";
 
 const links = [
   { to: "/gym", label: "The Gym (London)" },
@@ -21,7 +22,7 @@ export default function Header() {
     <header className={`site-header${open ? " is-open" : ""}`}>
       <div className="wrap nav">
         <Link to="/" className="brand" aria-label="Miah Brothers Boxing home">
-          <img src="/images/logo-red.png" alt="" width="669" height="358" />
+          <img src={asset("images/logo-red.png")} alt="" width="669" height="358" />
         </Link>
 
         <button

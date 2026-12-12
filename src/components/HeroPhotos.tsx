@@ -1,13 +1,14 @@
 import { useEffect, useState } from "react";
+import { asset } from "../asset";
 
 const photos = [
   {
-    src: "/images/bout.jpg",
+    src: asset("images/bout.jpg"),
     alt: "Boxer in the red corner throwing a jab during an amateur bout",
     position: "30% center",
   },
   {
-    src: "/images/win-red-corner.jpg",
+    src: asset("images/win-red-corner.jpg"),
     alt: "Red corner boxer with his hand raised by the referee after a win",
     position: "center 25%",
   },
