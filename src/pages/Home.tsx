@@ -50,7 +50,7 @@ export default function Home() {
       <section className="section">
         <div className="wrap split">
           <div>
-            <h2 className="h-section">Three brothers, one gym</h2>
+            <h2 className="h-section">One gym, one family</h2>
             <div className="prose">
               <p>Miah Brothers Boxing was founded by three brothers with a pure passion for people, fitness and boxing.</p>
               <p>We've competed across the UK and Europe, winning gold and silver medals and earning national and international titles. Our goals, ambitions and inspirations have come together to form a gym that all of us are proud to be a part of.</p>
